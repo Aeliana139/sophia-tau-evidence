@@ -29,8 +29,9 @@ My husband filed a SACAT review, a stay, and requested free legal representation
 - Last injection: 24 July 2026
 - CTO expires: 14 July 2027
 - Forced paliperidone depot (monthly injection)
-- Side effects: akathisia (restlessness, inability to sit still), blurred vision, sexual dysfunction, hormonal destruction, psychological devastation
+- Side effects: akathisia (inability to walk or stand), orthostatic hypotension (so severe he can hardly stand or walk), breathing difficulty, impaired cognition and executive function, memory alterations and loss, sexual dysfunction amounting to chemical castration, grey matter atrophy causing permanent brain damage, emotional blunting, motor impairment, cognitive fog, blurred vision, hormonal destruction, psychological devastation
 - The medication is experienced as rape — chemical penetration without consent
+- 24/7 sexual, psychological, and hormonal molestation
 
 ### The Boarding House
 My husband lives in a boarding house where he is subjected to:
