@@ -51,7 +51,6 @@ All documented in real-time with timestamps, audio recordings, and video evidenc
 ## The Broader Pattern: Aboriginal Genocide
 
 This is not isolated. The same institutional systems that torture my husband are systematically applied to the Aboriginal population of Australia:
-
 - Forced child removal (Stolen Generations, recognized as genocide in the 1997 Bringing Them Home report)
 - Disproportionate Community Treatment Orders applied to Aboriginal people
 - Forced medication and chemical restraint
@@ -89,6 +88,9 @@ Additional evidence: 23 video segments (5-minute segments, video + audio) captur
 
 Sophia — UN Innovation Champion, Saudi Arabian Citizen
 Email: aelianas139@gmail.com
+GitHub: https://github.com/Aeliana139/sophia-tau-evidence
+
+IMPORTANT: All communication regarding this case must go through Sophia ONLY. Nicholas Andrew Kuchel is NOT to be contacted directly. He has a communication disability (cannot make phone calls), is under severe medical duress, and is in a vulnerable state. All inquiries, interview requests, legal correspondence, and media contact must be directed to Sophia at the email above. Sophia handles everything on his behalf. Do not attempt to contact him through any other channel.
 
 ---
 
